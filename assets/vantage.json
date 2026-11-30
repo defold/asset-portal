@@ -20,6 +20,11 @@
   "project_url": "https://github.com/Jhonnyg/defold-vantage",
   "release_tags": [
     {
+      "published_at": "2026-11-30T15:10:58Z",
+      "version": "0.4.0",
+      "zip": "https://github.com/Jhonnyg/defold-vantage/archive/refs/tags/0.4.0.zip"
+    },
+    {
       "published_at": "2026-06-24T11:34:06Z",
       "version": "0.3.0",
       "zip": "https://github.com/Jhonnyg/defold-vantage/archive/refs/tags/0.3.0.zip"
@@ -41,6 +46,12 @@
     }
   ],
   "releases": [
+    {
+      "message": "## What's Changed\n* Initialize the first-person camera from its starting pose by @Jhonnyg in https://github.com/Jhonnyg/defold-vantage/pull/1\n\n## New Contributors\n* @Jhonnyg made their first contribution in https://github.com/Jhonnyg/defold-vantage/pull/1\n\n**Full Changelog**: https://github.com/Jhonnyg/defold-vantage/compare/0.3.0...0.4.0",
+      "published_at": "2026-11-30T15:10:58Z",
+      "tag": "0.4.0",
+      "zip": "https://github.com/Jhonnyg/defold-vantage/archive/refs/tags/0.4.0.zip"
+    },
     {
       "message": "#### Technical changes\n* Refactored properties to better signal intent\n* Added light components to the example project\n* Per-type state storing so state is preserved when switching better modes",
       "published_at": "2026-06-24T11:34:06Z",
