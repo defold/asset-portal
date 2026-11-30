@@ -1,0 +1,85 @@
+{
+  "author_id": "defold-foundation",
+  "description": "A native extension for checking and requesting Android application permissions at runtime, with results delivered through Lua callbacks. Permissions must be declared in the Android manifest. Requires Android API level 23 or newer.",
+  "images": {
+    "thumb": "permissions-thumb.webp"
+  },
+  "isDefoldLibrary": true,
+  "library_url": "https://github.com/defold/extension-permissions/archive/refs/tags/1.1.3.zip",
+  "license": "MIT License",
+  "name": "Permissions",
+  "platforms": [
+    "Android"
+  ],
+  "project_url": "https://github.com/defold/extension-permissions",
+  "release_tags": [
+    {
+      "published_at": "2026-10-07T17:28:25Z",
+      "version": "1.1.3",
+      "zip": "https://github.com/defold/extension-permissions/archive/refs/tags/1.1.3.zip"
+    },
+    {
+      "published_at": "2026-09-24T07:53:49Z",
+      "version": "1.1.2",
+      "zip": "https://github.com/defold/extension-permissions/archive/refs/tags/1.1.2.zip"
+    },
+    {
+      "published_at": "2026-09-06T06:37:19Z",
+      "version": "1.1.1",
+      "zip": "https://github.com/defold/extension-permissions/archive/refs/tags/1.1.1.zip"
+    },
+    {
+      "published_at": "2026-07-17T15:42:06Z",
+      "version": "1.1.0",
+      "zip": "https://github.com/defold/extension-permissions/archive/refs/tags/1.1.0.zip"
+    },
+    {
+      "published_at": "2023-07-30T19:49:34Z",
+      "version": "1.0.0",
+      "zip": "https://github.com/defold/extension-permissions/archive/refs/tags/1.0.0.zip"
+    }
+  ],
+  "releases": [
+    {
+      "message": "Improves Android permission handling during app shutdown and engine reboots.\n\n* Fix a crash when permission results arrive during shutdown or `sys.reboot()`. ([#7](https://github.com/defold/extension-permissions/issues/7))\n* Release memory held by pending permission results during shutdown and reboot.",
+      "min_defold_version": "1.13.0",
+      "published_at": "2026-10-07T17:28:25Z",
+      "tag": "1.1.3",
+      "zip": "https://github.com/defold/extension-permissions/archive/refs/tags/1.1.3.zip"
+    },
+    {
+      "message": "Pins AndroidX Core to 1.17.0 to match the Android API 36 SDK used by Defold's build server.",
+      "min_defold_version": "1.13.0",
+      "published_at": "2026-09-24T07:53:49Z",
+      "tag": "1.1.2",
+      "zip": "https://github.com/defold/extension-permissions/archive/refs/tags/1.1.2.zip"
+    },
+    {
+      "message": "Add R8 keep rules",
+      "min_defold_version": "1.10.0",
+      "published_at": "2026-09-06T06:37:19Z",
+      "tag": "1.1.1",
+      "zip": "https://github.com/defold/extension-permissions/archive/refs/tags/1.1.1.zip"
+    },
+    {
+      "message": "* Use newer Android libraries for better compatibility with the other Android extensions.\n* Minimum required Android API is 23",
+      "min_defold_version": "1.10.0",
+      "published_at": "2026-07-17T15:42:06Z",
+      "tag": "1.1.0",
+      "zip": "https://github.com/defold/extension-permissions/archive/refs/tags/1.1.0.zip"
+    },
+    {
+      "message": "This is the initial release of the extension that supports checking and requesting permissions on Android.",
+      "published_at": "2023-07-30T19:49:34Z",
+      "tag": "1.0.0",
+      "zip": "https://github.com/defold/extension-permissions/archive/refs/tags/1.0.0.zip"
+    }
+  ],
+  "stars": 3,
+  "tags": [
+    "OS",
+    "Device"
+  ],
+  "timestamp": 1690467399.0,
+  "website_url": "https://defold.com/extension-permissions/"
+}
