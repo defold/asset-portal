@@ -1,0 +1,55 @@
+{
+  "author_id": "defold-foundation",
+  "description": "Play MPEG-1 video in Defold with this native extension powered by pl_mpeg. Load video data from a resource, decode frames into a buffer, control playback and looping, seek to a specific time, and query video dimensions and duration.",
+  "images": {
+    "thumb": "videoplayermpeg-thumb.webp"
+  },
+  "isDefoldLibrary": true,
+  "library_url": "https://github.com/defold/extension-videoplayer-mpeg/archive/refs/tags/1.1.1.zip",
+  "license": "MIT License",
+  "name": "Videoplayer - MPEG",
+  "project_url": "https://github.com/defold/extension-videoplayer-mpeg",
+  "release_tags": [
+    {
+      "published_at": "2025-06-28T18:58:27Z",
+      "version": "1.1.1",
+      "zip": "https://github.com/defold/extension-videoplayer-mpeg/archive/refs/tags/1.1.1.zip"
+    },
+    {
+      "published_at": "2025-06-28T08:59:45Z",
+      "version": "1.1.0",
+      "zip": "https://github.com/defold/extension-videoplayer-mpeg/archive/refs/tags/1.1.0.zip"
+    },
+    {
+      "published_at": "2024-09-12T20:45:50Z",
+      "version": "1.0.0",
+      "zip": "https://github.com/defold/extension-videoplayer-mpeg/archive/refs/tags/1.0.0.zip"
+    }
+  ],
+  "releases": [
+    {
+      "message": "",
+      "published_at": "2025-06-28T18:58:27Z",
+      "tag": "1.1.1",
+      "zip": "https://github.com/defold/extension-videoplayer-mpeg/archive/refs/tags/1.1.1.zip"
+    },
+    {
+      "message": "FIX: Previous versions crashed on Android devices",
+      "published_at": "2025-06-28T08:59:45Z",
+      "tag": "1.1.0",
+      "zip": "https://github.com/defold/extension-videoplayer-mpeg/archive/refs/tags/1.1.0.zip"
+    },
+    {
+      "message": "",
+      "published_at": "2024-09-12T20:45:50Z",
+      "tag": "1.0.0",
+      "zip": "https://github.com/defold/extension-videoplayer-mpeg/archive/refs/tags/1.0.0.zip"
+    }
+  ],
+  "stars": 7,
+  "tags": [
+    "Video"
+  ],
+  "timestamp": 1719812150,
+  "website_url": ""
+}
