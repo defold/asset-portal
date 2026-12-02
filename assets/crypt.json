@@ -1,0 +1,27 @@
+{
+  "author_id": "defold-foundation",
+  "description": "Official Defold native extension for cryptographic and data encoding functions. Calculate SHA-1, SHA-256, SHA-512 and MD5 hashes, encode or decode Base64, and encrypt or decrypt data with XTEA.",
+  "id": "crypt",
+  "images": {
+    "thumb": "crypt-thumb.webp"
+  },
+  "isDefoldLibrary": true,
+  "library_url": "https://github.com/defold/extension-crypt/archive/master.zip",
+  "license": "MIT",
+  "name": "Crypt",
+  "platforms": [
+    "iOS",
+    "Android",
+    "macOS",
+    "Windows",
+    "Linux",
+    "HTML5"
+  ],
+  "project_url": "https://github.com/defold/extension-crypt",
+  "stars": 16,
+  "tags": [
+    "Security"
+  ],
+  "timestamp": 1796119861.0,
+  "website_url": "https://defold.com/extension-crypt/"
+}
