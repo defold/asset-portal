@@ -107,8 +107,8 @@ ASSET_IMAGE_EXTENSIONS = set([".webp", ".png", ".jpg", ".jpeg"])
 AUTHOR_ID_RE = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
 
 
-def validate_asset_authors():
-    print("Validating asset authors")
+def validate_asset_metadata():
+    print("Validating asset metadata")
     errors = []
     for filename in sorted(find_files("assets", "*.json")):
         asset_id = os.path.basename(filename).replace(".json", "")
@@ -123,9 +123,14 @@ def validate_asset_authors():
             errors.append(
                 "{}: author_id must use lowercase ASCII kebab-case".format(asset_id)
             )
+        platforms = asset.get("platforms")
+        if not isinstance(platforms, list) or not all(
+            isinstance(platform, str) and platform.strip() for platform in platforms
+        ):
+            errors.append("{}: platforms must be an array of platform names".format(asset_id))
 
     if errors:
-        print("Invalid asset authors:")
+        print("Invalid asset metadata:")
         for error in errors[:50]:
             print(" - {}".format(error))
         if len(errors) > 50:
@@ -1115,7 +1120,7 @@ for command in args.commands:
     elif command == "library":
         update_is_defold_library_flags(args.githubtoken, asset_id=args.asset)
     elif command == "validate":
-        validate_asset_authors()
+        validate_asset_metadata()
         validate_external_actions()
         validate_asset_images()
     elif command == "commit":
