@@ -18,6 +18,54 @@
     "HTML5"
   ],
   "project_url": "https://github.com/defold/extension-crypt",
+  "release_tags": [
+    {
+      "published_at": "2023-07-15T14:19:49Z",
+      "version": "1.1.0",
+      "zip": "https://github.com/defold/extension-crypt/archive/refs/tags/1.1.0.zip"
+    },
+    {
+      "published_at": "2021-11-03T09:27:30Z",
+      "version": "1.0.2",
+      "zip": "https://github.com/defold/extension-crypt/archive/refs/tags/1.0.2.zip"
+    },
+    {
+      "published_at": "2021-10-06T22:29:11Z",
+      "version": "1.0.1",
+      "zip": "https://github.com/defold/extension-crypt/archive/refs/tags/1.0.1.zip"
+    },
+    {
+      "published_at": "2021-05-30T22:01:03Z",
+      "version": "1.0.0",
+      "zip": "https://github.com/defold/extension-crypt/archive/refs/tags/1.0.0.zip"
+    }
+  ],
+  "releases": [
+    {
+      "message": "NEW: `encrypt_xtea()` and `decrypt_xtea()`. Thanks @d954mas",
+      "published_at": "2023-07-15T14:19:49Z",
+      "tag": "1.1.0",
+      "zip": "https://github.com/defold/extension-crypt/archive/refs/tags/1.1.0.zip"
+    },
+    {
+      "message": "FIX: Encode/decode now properly handles strings containing null/0x0 bytes - Thanks @aglitchman",
+      "published_at": "2021-11-03T09:27:30Z",
+      "tag": "1.0.2",
+      "zip": "https://github.com/defold/extension-crypt/archive/refs/tags/1.0.2.zip"
+    },
+    {
+      "message": "FIX: Base-64 length calculation was not correct. Fixes #2",
+      "published_at": "2021-10-06T22:29:11Z",
+      "tag": "1.0.1",
+      "zip": "https://github.com/defold/extension-crypt/archive/refs/tags/1.0.1.zip"
+    },
+    {
+      "message": "NEW: Added crypt.md5(), crypt.sha1() and crypt.sha512(). Thanks @SpencerWF !",
+      "published_at": "2021-05-30T22:01:03Z",
+      "tag": "1.0.0",
+      "zip": "https://github.com/defold/extension-crypt/archive/refs/tags/1.0.0.zip"
+    }
+  ],
   "stars": 16,
   "tags": [
     "Security"
