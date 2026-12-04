@@ -16,9 +16,26 @@
     "html5"
   ],
   "project_url": "https://github.com/potatojam/extension-avif",
+  "release_tags": [
+    {
+      "published_at": "2026-12-02T21:04:08Z",
+      "version": "1.0.0",
+      "zip": "https://github.com/potatojam/extension-avif/releases/download/1.0.0/extension-avif.zip"
+    }
+  ],
+  "releases": [
+    {
+      "message": "Load still AVIF images from bundled files or HTTP responses on macOS, Windows, Linux, iOS, Android and HTML5.\n\n- Use `avif.load_texture()` to display an image on a GUI node or update the texture used by a game-object sprite.\n- Use `avif.decode()` to read premultiplied RGBA pixels in Lua. Both loading functions are asynchronous and support cancellation with `avif.cancel()`.\n- On HTML5, the extension checks browser AVIF support while the engine loads and downloads a separate WASM decoder only when needed. The texture API can upload a browser-decoded image directly to WebGL.\n\nTested with Defold 1.14.1. [Lua API and examples](https://github.com/potatojam/extension-avif/blob/1.0.0/README.md#lua-api)\n\n## Installation\n\nAdd this URL under **Project → Dependencies** in `game.project`, then choose **Project → Fetch Libraries**.\n\n```text\nhttps://github.com/potatojam/extension-avif/releases/download/1.0.0/extension-avif.zip\n```",
+      "published_at": "2026-12-02T21:04:08Z",
+      "tag": "1.0.0",
+      "zip": "https://github.com/potatojam/extension-avif/releases/download/1.0.0/extension-avif.zip"
+    }
+  ],
+  "stars": 0,
   "tags": [
     "Image",
     "Rendering",
     "Utilities"
-  ]
+  ],
+  "timestamp": 1796381785.0
 }
