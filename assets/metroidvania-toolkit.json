@@ -1,0 +1,38 @@
+{
+  "author_id": "schlista",
+  "description": "A Tiled-first toolkit for building full-size metroidvanias in Defold without writing code. Paint rooms and place gameplay objects in Tiled, connect rooms in the Layout Editor, tune the game in Game Settings and export a standalone Defold project. Includes traversal abilities, combat and status effects, multi-phase bosses, combat trials, shops, crafting, equipment, a world map with fast travel, branching dialogue, cutscenes, quests, multiple endings, New Game+, translations, accessibility options, and optional Steam and Spine add-ons. A showcase world demonstrates the systems. Windows is verified; macOS and Linux are experimental. Free for personal, non-commercial use. Selling or monetizing a game requires a Commercial License for each person using the toolkit commercially: a one-time $40 purchase that never expires. Demonstration art and audio must be replaced before release.",
+  "external_actions": [
+    {
+      "label": "Buy Commercial License ($40)",
+      "type": "buy",
+      "url": "https://schlista.itch.io/metroidvania-toolkit-commercial-license"
+    },
+    {
+      "label": "Download on itch.io",
+      "type": "external",
+      "url": "https://schlista.itch.io/metroidvania-toolkit"
+    },
+    {
+      "label": "Donate on Ko-Fi",
+      "type": "support",
+      "url": "https://ko-fi.com/schlista"
+    }
+  ],
+  "forum_url": "https://forum.defold.com/t/metroidvania-toolkit-alpha-release/83532",
+  "images": {
+    "thumb": "metroidvania-toolkit-thumb.webp"
+  },
+  "license": "Metroidvania Toolkit License (custom): free for personal, non-commercial use; commercial use requires a paid Commercial License, one per person (one-time $40)",
+  "name": "Metroidvania Toolkit",
+  "platforms": [
+    "macos",
+    "windows",
+    "linux"
+  ],
+  "project_url": "https://github.com/schlista/Metroidvania-Toolkit",
+  "tags": [
+    "Editor",
+    "Tilemaps",
+    "Tools"
+  ]
+}
