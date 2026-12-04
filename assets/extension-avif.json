@@ -1,0 +1,24 @@
+{
+  "author_id": "potato-jam",
+  "description": "A native Defold extension for loading still AVIF images at runtime on macOS, Windows, Linux, iOS, Android, and HTML5. Display decoded images in GUI nodes or sprites, or decode to access RGBA pixels from Lua. Includes asynchronous requests, cancellation, texture reuse, and a browser fallback for HTML5.",
+  "images": {
+    "thumb": "extension-avif-thumb.webp"
+  },
+  "isDefoldLibrary": true,
+  "library_url": "https://github.com/potatojam/extension-avif/releases/download/1.0.0/extension-avif.zip",
+  "name": "AVIF for Defold",
+  "platforms": [
+    "macos",
+    "windows",
+    "linux",
+    "ios",
+    "android",
+    "html5"
+  ],
+  "project_url": "https://github.com/potatojam/extension-avif",
+  "tags": [
+    "Image",
+    "Rendering",
+    "Utilities"
+  ]
+}
