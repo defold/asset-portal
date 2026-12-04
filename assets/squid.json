@@ -7,7 +7,7 @@
     "thumb": "squid-thumb.jpg"
   },
   "isDefoldLibrary": true,
-  "library_url": "https://github.com/paweljarosz/squid/archive/refs/tags/1.2.zip",
+  "library_url": "https://github.com/paweljarosz/squid/archive/refs/tags/1.3.zip",
   "license": "MIT",
   "name": "Squid",
   "platforms": [
@@ -20,6 +20,11 @@
   ],
   "project_url": "https://github.com/paweljarosz/squid",
   "release_tags": [
+    {
+      "published_at": "2026-12-04T14:26:11Z",
+      "version": "1.3",
+      "zip": "https://github.com/paweljarosz/squid/archive/refs/tags/1.3.zip"
+    },
     {
       "published_at": "2025-01-20T22:32:23Z",
       "version": "1.2",
@@ -37,6 +42,12 @@
     }
   ],
   "releases": [
+    {
+      "message": "Squid 1.3 adds logger adapters for external libraries, configurable source locations, and fixes for log data and error handling.\n\n### What’s new\n\n- Added squid.get_logger(tag, is_allowed, stack_level), an adapter with dot- and colon-compatible logging methods for libraries such as Pigeon and Saver.\n- Added optional stack_level arguments and the STACK_DEFAULT and STACK_WRAPPER constants for choosing which caller appears in debug logs.\n- Added a Lua regression suite covering logging, filtering, adapters, source locations, and error handling.\n\n### Fixes\n\n- String tags are no longer duplicated as Data:; boolean false is now logged as data.\n- Error handling tolerates missing source, message, or traceback fields.\n- Save paths and save errors are included in log messages.\n- Removed the extra config/ prefix from Linux log paths.\n\n### Upgrading from 1.2\n\nExisting documented logging calls remain valid. The new trailing stack_level arguments are optional and retain the previous default of 3.\n\nSome behavior changes may affect existing projects:\n\n- squid.new(tag) now preserves the tag’s allowlist state when is_allowed is omitted. Pass false explicitly to retain the previous behavior.\n- Strings passed as data_or_tag are no longer printed as data. Put text payloads in the message or a table.\n- On Linux, new logs may be written to a different location. Existing logs are not migrated.\n- The log text format has changed; tools that parse exact output may need updating.",
+      "published_at": "2026-12-04T14:26:11Z",
+      "tag": "1.3",
+      "zip": "https://github.com/paweljarosz/squid/archive/refs/tags/1.3.zip"
+    },
     {
       "message": "* Added message when saving logs and crashes with location of the saved file:\n(e.g. ```INFO:   [squid]: [14:47:48] squid/squid.lua:122: Succesfully saved at: \n Data: /home/pawel/snap/steam/common/.config/squid_app_catalog/squid_log_file_2025-01-20_22_32.txt```)\n* Added default level to plain squid.log() function set as squid.INFO when no level is provided by user.\n\n* Fixed code address nesting level when using instantiated squid logger.\n* Fixed Lua annotations when using instantiated squid logger.\n* Fixed printing condition not working issue.\n\n* Improved documentation and example script, added API documentation.",
       "published_at": "2025-01-20T22:32:23Z",
