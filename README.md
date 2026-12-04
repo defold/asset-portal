@@ -4,6 +4,14 @@ Collection of Defold assets, libraries and extensions. The asset definitions lis
 ## Submitting an asset
 Submit a new asset for inclusion in this collection either via the `Submit Asset` button on the Asset Portal or by [creating an issue](https://github.com/defold/asset-portal/issues/new?template=new-asset.md).
 
+When adding `assets/<asset-id>.json`, check these fields before opening a pull request.
+
+- Include `platforms` as a JSON array of supported platform names, even for a single target (for example, `"platforms": ["Android"]`). Verify support against the project's documentation or build targets. The site reads this field to generate the asset page and search index.
+- Choose each tag from `asset_allowed_tags` in the [site configuration](https://github.com/defold/defold.github.io/blob/master/_config.yml). An unknown tag stops the site's asset build.
+- Use the exact `id` from the [site author registry](https://github.com/defold/defold.github.io/blob/master/_data/authors.json) for `author_id`. Official Defold extensions use `defold-foundation`.
+
+Run `python3 update.py validate` before committing. After merging, check that the [site's asset-portal run](https://github.com/defold/defold.github.io/actions?query=event%3Arepository_dispatch+asset-portal) completes both the asset update and deployment.
+
 ## Updating an asset
 You can update an asset by modifying its metadata file. The metadata for all assets can be found in the `assets` folder of this repository. Once you are happy with the changes please submit a pull request.
 
