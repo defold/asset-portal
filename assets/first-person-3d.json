@@ -1,9 +1,12 @@
 {
   "author_id": "grify",
   "description": "A first-person 3D project template based on the community Scene3D project. It adds a capsule-based FPS camera to Scene3D's 3D rendering and physics setup, giving you a starting point for building first-person games. The project includes example controls and dependencies for screenshots, clipboard access, pointer locking, and platform-specific features.",
+  "forum_url": "https://forum.defold.com/t/1st-person-3d-camera-template/83531",
   "images": {
     "thumb": "3d-scene-fps-sample.webp"
   },
+  "isDefoldLibrary": true,
+  "license": "MIT License",
   "name": "First Person 3D",
   "platforms": [
     "android",
@@ -13,13 +16,13 @@
     "linux",
     "html5"
   ],
+  "project_url": "https://github.com/corotdev/defold-1st-person-3d",
+  "stars": 1,
   "tags": [
     "3D",
     "Camera",
     "Samples"
   ],
-  "license": "MIT License",
-  "project_url": "https://github.com/corotdev/defold-1st-person-3d",
-  "forum_url": "https://forum.defold.com/t/1st-person-3d-camera-template/83531",
+  "timestamp": 1796328288.0,
   "website_url": "https://corot.se"
 }
