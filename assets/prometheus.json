@@ -16,6 +16,11 @@
   "project_url": "https://github.com/defold/extension-prometheus",
   "release_tags": [
     {
+      "published_at": "2026-12-10T10:29:45Z",
+      "version": "2.0.4",
+      "zip": "https://github.com/defold/extension-prometheus/archive/refs/tags/2.0.4.zip"
+    },
+    {
       "published_at": "2026-02-12T07:09:10Z",
       "version": "2.0.3",
       "zip": "https://github.com/defold/extension-prometheus/archive/refs/tags/2.0.3.zip"
@@ -42,6 +47,12 @@
     }
   ],
   "releases": [
+    {
+      "message": "## What's Changed\n* Take project root into account when checking disabled state by @britzl in https://github.com/defold/extension-prometheus/pull/12\n\n\n**Full Changelog**: https://github.com/defold/extension-prometheus/compare/2.0.3...2.0.4",
+      "published_at": "2026-12-10T10:29:45Z",
+      "tag": "2.0.4",
+      "zip": "https://github.com/defold/extension-prometheus/archive/refs/tags/2.0.4.zip"
+    },
     {
       "message": "FIX: Updated to new API function to unpack libs and tools via bob",
       "published_at": "2026-02-12T07:09:10Z",
