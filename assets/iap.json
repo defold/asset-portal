@@ -18,6 +18,11 @@
   "project_url": "https://github.com/defold/extension-iap",
   "release_tags": [
     {
+      "published_at": "2026-12-11T09:55:29Z",
+      "version": "8.5.0",
+      "zip": "https://github.com/defold/extension-iap/archive/refs/tags/8.5.0.zip"
+    },
+    {
       "published_at": "2026-09-06T06:32:13Z",
       "version": "8.4.1",
       "zip": "https://github.com/defold/extension-iap/archive/refs/tags/8.4.1.zip"
@@ -189,6 +194,12 @@
     }
   ],
   "releases": [
+    {
+      "message": "## What's Changed\n* Support arm64_sim-ios by @ekharkunov in https://github.com/defold/extension-iap/pull/85\n* Fix Android crashes from late IAP callbacks by @AGulev in https://github.com/defold/extension-iap/pull/87\n* Expose billing code and message by @britzl in https://github.com/defold/extension-iap/pull/91\n* Add function to get store country by @britzl in https://github.com/defold/extension-iap/pull/92\n\n**Full Changelog**: https://github.com/defold/extension-iap/compare/8.4.1...8.5.0",
+      "published_at": "2026-12-11T09:55:29Z",
+      "tag": "8.5.0",
+      "zip": "https://github.com/defold/extension-iap/archive/refs/tags/8.5.0.zip"
+    },
     {
       "message": "Add R8 keep rules",
       "min_defold_version": "1.12.0",

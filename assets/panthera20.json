@@ -20,7 +20,7 @@
   },
   "isDefoldLibrary": true,
   "library_release_tag_prefix": "runtime.",
-  "library_url": "https://github.com/Insality/panthera/archive/refs/tags/runtime.11.zip",
+  "library_url": "https://github.com/Insality/panthera/archive/refs/tags/runtime.12.zip",
   "license": "MIT",
   "name": "Panthera 2.0 Runtime",
   "platforms": [
@@ -33,6 +33,11 @@
   ],
   "project_url": "https://github.com/Insality/panthera",
   "release_tags": [
+    {
+      "published_at": "2026-12-01T13:27:30Z",
+      "version": "runtime.12",
+      "zip": "https://github.com/Insality/panthera/archive/refs/tags/runtime.12.zip"
+    },
     {
       "published_at": "2026-10-06T07:26:14Z",
       "version": "editor.1259",
