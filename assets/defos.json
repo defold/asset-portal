@@ -21,6 +21,11 @@
   "project_url": "https://github.com/subsoap/defos",
   "release_tags": [
     {
+      "published_at": "2026-12-16T09:14:42Z",
+      "version": "v3.0.0",
+      "zip": "https://github.com/subsoap/defos/archive/refs/tags/v3.0.0.zip"
+    },
+    {
       "published_at": "2026-04-07T01:45:51Z",
       "version": "v2.8.7",
       "zip": "https://github.com/subsoap/defos/archive/refs/tags/v2.8.7.zip"
@@ -147,6 +152,13 @@
     }
   ],
   "releases": [
+    {
+      "message": "This release adds desktop process detection and restores macOS compatibility with Defold 1.14.3.\n\n### Dependency URL\n\nAdd this to your `game.project`\n\nhttps://github.com/subsoap/defos/archive/refs/tags/v3.0.0.zip\n\n### Changes\n\n* Added `defos.is_process_running(executable_name)` to check whether a process is running on Windows, macOS and Linux. Always returns `false` on HTML5.\n* Fixed macOS builds after the removal of GLFW from Defold.\n* Fixed custom cursor restoration when the pointer re-enters the game window on macOS.\n* Updated the example project to use `sys.get_config_string()`.\n\n### Compatibility\n\nRequires Defold 1.14.3 or newer. For older versions of Defold, use [v2.8.7](https://github.com/subsoap/defos/releases/tag/v2.8.7).",
+      "min_defold_version": "1.14.3",
+      "published_at": "2026-12-16T09:14:42Z",
+      "tag": "v3.0.0",
+      "zip": "https://github.com/subsoap/defos/archive/refs/tags/v3.0.0.zip"
+    },
     {
       "message": "### Dependency URL:\n\nAdd this to your game.project:\n\nhttps://github.com/subsoap/defos/archive/refs/tags/v2.8.7.zip\n\n### Changes\n\nFix crash on macOS when toggling borderless after fullscreen.\n\nNote: This may still need more work in the future for edge cases.",
       "published_at": "2026-04-07T01:45:51Z",
