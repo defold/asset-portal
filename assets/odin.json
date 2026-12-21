@@ -1,0 +1,48 @@
+{
+  "author_id": "defold-foundation",
+  "description": "Extension for ODIN Voice SDK by 4Players for real-time 3D spatial voice chat.",
+  "description_long": "ODIN Voice is a cross-platform software development kit (SDK) by 4Players GmbH that lets developers add real-time voice chat to multiplayer games, apps, and websites. It's built for low latency, noise suppression, and automatic 3D spatial audio. This extension lets you use the ODIN Voice SDK from Lua to join rooms, track when players join or leave, and send reliable messages to specific players or the whole room.",
+  "documentation_url": "https://defold.com/extension-odin/",
+  "images": {
+    "thumb": "odin-thumb.webp"
+  },
+  "isDefoldLibrary": true,
+  "library_url": "https://github.com/defold/extension-odin/archive/refs/tags/1.1.0.zip",
+  "license": "MIT (extension), 4Players ODIN Voice SDK License (bundled SDK)",
+  "name": "ODIN Voice",
+  "platforms": [
+    "Android",
+    "iOS",
+    "Linux",
+    "macOS",
+    "Windows"
+  ],
+  "project_url": "https://github.com/defold/extension-odin",
+  "release_tags": [
+    {
+      "published_at": "2026-12-16T09:04:25Z",
+      "version": "1.1.0",
+      "zip": "https://github.com/defold/extension-odin/archive/refs/tags/1.1.0.zip"
+    },
+    {
+      "published_at": "2025-09-15T22:34:28Z",
+      "version": "1.0.0",
+      "zip": "https://github.com/defold/extension-odin/archive/refs/tags/1.0.0.zip"
+    }
+  ],
+  "releases": [
+    {
+      "message": "## What's Changed\n* Updated to ODIN Voice SDK 2.2.9 by @britzl in https://github.com/defold/extension-odin/pull/4\n\n## New Contributors\n* @britzl made their first contribution in https://github.com/defold/extension-odin/pull/4\n\n**Full Changelog**: https://github.com/defold/extension-odin/compare/1.0.0...1.1.0",
+      "published_at": "2026-12-16T09:04:25Z",
+      "tag": "1.1.0",
+      "zip": "https://github.com/defold/extension-odin/archive/refs/tags/1.1.0.zip"
+    }
+  ],
+  "stars": 0,
+  "tags": [
+    "Audio",
+    "Network"
+  ],
+  "timestamp": 1797842365,
+  "website_url": "https://www.4players.io/?utm_source=defold&utm_medium=referral&utm_campaign=defold&utm_content=defold-website"
+}
