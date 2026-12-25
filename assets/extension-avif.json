@@ -5,7 +5,7 @@
     "thumb": "extension-avif-thumb.webp"
   },
   "isDefoldLibrary": true,
-  "library_url": "https://github.com/potatojam/extension-avif/releases/download/1.0.0/extension-avif.zip",
+  "library_url": "https://github.com/potatojam/extension-avif/releases/download/1.1.0/extension-avif.zip",
   "name": "AVIF for Defold",
   "platforms": [
     "macos",
@@ -18,12 +18,23 @@
   "project_url": "https://github.com/potatojam/extension-avif",
   "release_tags": [
     {
+      "published_at": "2026-12-25T09:59:55Z",
+      "version": "1.1.0",
+      "zip": "https://github.com/potatojam/extension-avif/releases/download/1.1.0/extension-avif.zip"
+    },
+    {
       "published_at": "2026-12-02T21:04:08Z",
       "version": "1.0.0",
       "zip": "https://github.com/potatojam/extension-avif/releases/download/1.0.0/extension-avif.zip"
     }
   ],
   "releases": [
+    {
+      "message": "Load a group of AVIF textures faster on HTML5 by letting the browser decode several images at once.\n\n- Set `web_texture_concurrency` under `[avif]` in `game.project` to a value from 1 to 4. The default is 1. Higher values can use more temporary memory.\n- WebGL texture uploads and Lua callbacks stay in submission order, with at most one completed request per engine update. You can still cancel each request independently.\n- Native decoding, `avif.decode()` and the downloadable software decoder continue to process one image at a time.\n\nTo enable three concurrent browser decodes, add the following setting.\n\n```ini\n[avif]\nweb_texture_concurrency = 3\n```\n\nTested with Defold 1.14.1 on HTML5 and 1.14.3 on macOS. [Lua API and examples](https://github.com/potatojam/extension-avif/blob/1.1.0/README.md#lua-api)\n\n## Installation\n\nAdd this URL under **Project → Dependencies** in `game.project`, then choose **Project → Fetch Libraries**.\n\n```text\nhttps://github.com/potatojam/extension-avif/releases/download/1.1.0/extension-avif.zip\n```",
+      "published_at": "2026-12-25T09:59:55Z",
+      "tag": "1.1.0",
+      "zip": "https://github.com/potatojam/extension-avif/releases/download/1.1.0/extension-avif.zip"
+    },
     {
       "message": "Load still AVIF images from bundled files or HTTP responses on macOS, Windows, Linux, iOS, Android and HTML5.\n\n- Use `avif.load_texture()` to display an image on a GUI node or update the texture used by a game-object sprite.\n- Use `avif.decode()` to read premultiplied RGBA pixels in Lua. Both loading functions are asynchronous and support cancellation with `avif.cancel()`.\n- On HTML5, the extension checks browser AVIF support while the engine loads and downloads a separate WASM decoder only when needed. The texture API can upload a browser-decoded image directly to WebGL.\n\nTested with Defold 1.14.1. [Lua API and examples](https://github.com/potatojam/extension-avif/blob/1.0.0/README.md#lua-api)\n\n## Installation\n\nAdd this URL under **Project → Dependencies** in `game.project`, then choose **Project → Fetch Libraries**.\n\n```text\nhttps://github.com/potatojam/extension-avif/releases/download/1.0.0/extension-avif.zip\n```",
       "published_at": "2026-12-02T21:04:08Z",
