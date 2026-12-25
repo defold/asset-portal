@@ -21,6 +21,16 @@
   "project_url": "https://github.com/defold/extension-spine",
   "release_tags": [
     {
+      "published_at": "2026-12-25T16:54:56Z",
+      "version": "4.10.5",
+      "zip": "https://github.com/defold/extension-spine/archive/refs/tags/4.10.5.zip"
+    },
+    {
+      "published_at": "2026-12-25T13:00:40Z",
+      "version": "4.10.4",
+      "zip": "https://github.com/defold/extension-spine/archive/refs/tags/4.10.4.zip"
+    },
+    {
       "published_at": "2026-12-14T22:14:11Z",
       "version": "4.10.3",
       "zip": "https://github.com/defold/extension-spine/archive/refs/tags/4.10.3.zip"
@@ -259,19 +269,23 @@
       "published_at": "2025-08-07T06:03:19Z",
       "version": "3.10.0",
       "zip": "https://github.com/defold/extension-spine/archive/refs/tags/3.10.0.zip"
-    },
-    {
-      "published_at": "2025-08-05T11:40:35Z",
-      "version": "3.9.7",
-      "zip": "https://github.com/defold/extension-spine/archive/refs/tags/3.9.7.zip"
-    },
-    {
-      "published_at": "2025-07-23T09:51:19Z",
-      "version": "3.9.6",
-      "zip": "https://github.com/defold/extension-spine/archive/refs/tags/3.9.6.zip"
     }
   ],
   "releases": [
+    {
+      "message": "This release fixes animation drift when using `spine.MIX_BLEND_ADD`. You no longer need to add extra keyframes to animations on lower tracks to prevent drift.\n\n## What's Changed\n\n- Fixed additive animation offsets accumulating every frame when lower tracks don't key the same properties.\n- Preserved slot colors set with `spine.set_slot_color()` and IK target positions set with `spine.set_ik_target_position()` when blending additive animations, until another animation replaces them.\n- Optimized animation updates for models with script-controlled slot colors and IK targets.\n- Added the Additive Drift Test example covering animation layering, transitions, IK targets and slot colors.\n\nThanks to @sashkent3 for the drift fix and regression example in [#326](https://github.com/defold/extension-spine/pull/326)!",
+      "min_defold_version": "1.14.3",
+      "published_at": "2026-12-25T16:54:56Z",
+      "tag": "4.10.5",
+      "zip": "https://github.com/defold/extension-spine/archive/refs/tags/4.10.5.zip"
+    },
+    {
+      "message": "This release fixes unexpected changes in bone scale and slot opacity when blending Spine animations.\n\n## What's Changed\n\n- Fixed incorrect blending of Y-only scale timelines when a bone has different X and Y scales.\n- Fixed RGB-only color timelines affecting slot opacity before their first keyframe.",
+      "min_defold_version": "1.14.3",
+      "published_at": "2026-12-25T13:00:40Z",
+      "tag": "4.10.4",
+      "zip": "https://github.com/defold/extension-spine/archive/refs/tags/4.10.4.zip"
+    },
     {
       "message": "This release updates the editor integration of this plugin following changes in the editor. It is needed for accurate Scene View selection in Defold 1.14.3 and later.",
       "min_defold_version": "1.14.3",
