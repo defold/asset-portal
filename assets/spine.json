@@ -21,6 +21,11 @@
   "project_url": "https://github.com/defold/extension-spine",
   "release_tags": [
     {
+      "published_at": "2026-12-28T14:55:21Z",
+      "version": "4.11.0",
+      "zip": "https://github.com/defold/extension-spine/archive/refs/tags/4.11.0.zip"
+    },
+    {
       "published_at": "2026-12-25T16:54:56Z",
       "version": "4.10.5",
       "zip": "https://github.com/defold/extension-spine/archive/refs/tags/4.10.5.zip"
@@ -264,14 +269,16 @@
       "published_at": "2025-08-12T19:06:06Z",
       "version": "3.12.0",
       "zip": "https://github.com/defold/extension-spine/archive/refs/tags/3.12.0.zip"
-    },
-    {
-      "published_at": "2025-08-07T06:03:19Z",
-      "version": "3.10.0",
-      "zip": "https://github.com/defold/extension-spine/archive/refs/tags/3.10.0.zip"
     }
   ],
   "releases": [
+    {
+      "message": "Characters that share a Spine scene can now wear different outfits. Pass a list of skins to `spine.set_skin()` or `gui.set_spine_skin()` to combine them on a single model or GUI node.\n\n```lua\nspine.set_skin(\"#spinemodel\", { \"original_body\", \"blue_head\" })\n```\n\n## What's Changed\n\n- Skins are applied in order. If several skins define an attachment for the same slot and placeholder, the last one wins. The original skins stay unchanged.\n- `go.get(url, \"skin\")` and `gui.get_spine_skin(node)` return an ordered list of hashes for a combination and a single hash otherwise. Pass the result back to `spine.set_skin()` or `gui.set_spine_skin()` to restore it.\n- Fixed `gui.get_spine_skin()` returning the skin selected in the editor after a runtime change. Cloned GUI nodes now keep the source node’s skin, including combinations.\n- After you switch `spine_scene`, skin edits, slot colors and attachment changes now use the new scene. The switch also clears IK targets from the previous skeleton.\n- After a hot reload, name lookups no longer find removed skins, animations, slots, attachments or IK constraints.\n- Added the [Combine Skins example](https://github.com/defold/extension-spine/tree/4.11.0/examples/combine_skins) showing two characters sharing one scene.\n\n**Compatibility**\n\n`go.set(url, \"skin\", ...)` still accepts a single hash. Passing a table of hashes or specifying an index now raises an error. Use `spine.set_skin(url, skins)` for a list.\n\nThanks to @sashkent3 for [#316](https://github.com/defold/extension-spine/pull/316)!",
+      "min_defold_version": "1.14.3",
+      "published_at": "2026-12-28T14:55:21Z",
+      "tag": "4.11.0",
+      "zip": "https://github.com/defold/extension-spine/archive/refs/tags/4.11.0.zip"
+    },
     {
       "message": "This release fixes animation drift when using `spine.MIX_BLEND_ADD`. You no longer need to add extra keyframes to animations on lower tracks to prevent drift.\n\n## What's Changed\n\n- Fixed additive animation offsets accumulating every frame when lower tracks don't key the same properties.\n- Preserved slot colors set with `spine.set_slot_color()` and IK target positions set with `spine.set_ik_target_position()` when blending additive animations, until another animation replaces them.\n- Optimized animation updates for models with script-controlled slot colors and IK targets.\n- Added the Additive Drift Test example covering animation layering, transitions, IK targets and slot colors.\n\nThanks to @sashkent3 for the drift fix and regression example in [#326](https://github.com/defold/extension-spine/pull/326)!",
       "min_defold_version": "1.14.3",
