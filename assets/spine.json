@@ -21,6 +21,11 @@
   "project_url": "https://github.com/defold/extension-spine",
   "release_tags": [
     {
+      "published_at": "2026-12-29T13:11:15Z",
+      "version": "4.11.1",
+      "zip": "https://github.com/defold/extension-spine/archive/refs/tags/4.11.1.zip"
+    },
+    {
       "published_at": "2026-12-28T14:55:21Z",
       "version": "4.11.0",
       "zip": "https://github.com/defold/extension-spine/archive/refs/tags/4.11.0.zip"
@@ -264,14 +269,16 @@
       "published_at": "2025-09-02T14:10:02Z",
       "version": "3.11.0",
       "zip": "https://github.com/defold/extension-spine/archive/refs/tags/3.11.0.zip"
-    },
-    {
-      "published_at": "2025-08-12T19:06:06Z",
-      "version": "3.12.0",
-      "zip": "https://github.com/defold/extension-spine/archive/refs/tags/3.12.0.zip"
     }
   ],
   "releases": [
+    {
+      "message": "Spine models now upload 46% less vertex data to the GPU, reducing the cost of rendering Spine animations.\n\n## What's Changed\n\n- Reduced Spine model vertex size from 52 to 28 bytes by packing texture coordinates and colors. GUI Spine nodes keep their existing vertex format.\n- Removed deprecated render API warnings when drawing Spine models ([#320](https://github.com/defold/extension-spine/issues/320)).\n- Updated frustum culling to use the bounding box of the current animation pose, even when the game object stays still.\n- Added the [Vertex Format Benchmark](https://github.com/defold/extension-spine/tree/4.11.1/examples/vertex_format_benchmark) example to measure rendering performance with meshes, black tint and quads.\n\n**Compatibility**\n\nSlot, skeleton and attachment colors now use 8 bits per channel and are clamped to the range 0–1. The `tint` property is unaffected.\n\nTexture coordinates now use 16-bit precision. With nearest filtering, rounding may slightly change which texel is sampled at pixel boundaries.\n\nCustom vertex shaders using `darkcolor` can follow the updated built-in shader by declaring it as `vec4` and using `darkcolor.rgb`. The alpha channel is unused.\n\nThanks to @sashkent3 for [#331](https://github.com/defold/extension-spine/pull/331)!",
+      "min_defold_version": "1.14.3",
+      "published_at": "2026-12-29T13:11:15Z",
+      "tag": "4.11.1",
+      "zip": "https://github.com/defold/extension-spine/archive/refs/tags/4.11.1.zip"
+    },
     {
       "message": "Characters that share a Spine scene can now wear different outfits. Pass a list of skins to `spine.set_skin()` or `gui.set_spine_skin()` to combine them on a single model or GUI node.\n\n```lua\nspine.set_skin(\"#spinemodel\", { \"original_body\", \"blue_head\" })\n```\n\n## What's Changed\n\n- Skins are applied in order. If several skins define an attachment for the same slot and placeholder, the last one wins. The original skins stay unchanged.\n- `go.get(url, \"skin\")` and `gui.get_spine_skin(node)` return an ordered list of hashes for a combination and a single hash otherwise. Pass the result back to `spine.set_skin()` or `gui.set_spine_skin()` to restore it.\n- Fixed `gui.get_spine_skin()` returning the skin selected in the editor after a runtime change. Cloned GUI nodes now keep the source node’s skin, including combinations.\n- After you switch `spine_scene`, skin edits, slot colors and attachment changes now use the new scene. The switch also clears IK targets from the previous skeleton.\n- After a hot reload, name lookups no longer find removed skins, animations, slots, attachments or IK constraints.\n- Added the [Combine Skins example](https://github.com/defold/extension-spine/tree/4.11.0/examples/combine_skins) showing two characters sharing one scene.\n\n**Compatibility**\n\n`go.set(url, \"skin\", ...)` still accepts a single hash. Passing a table of hashes or specifying an index now raises an error. Use `spine.set_skin(url, skins)` for a list.\n\nThanks to @sashkent3 for [#316](https://github.com/defold/extension-spine/pull/316)!",
       "min_defold_version": "1.14.3",
