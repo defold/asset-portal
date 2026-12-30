@@ -7,7 +7,7 @@
     "thumb": "playgama-bridge-thumb.png"
   },
   "isDefoldLibrary": true,
-  "library_url": "https://github.com/playgama/bridge-defold/archive/refs/tags/v2.5.0.zip",
+  "library_url": "https://github.com/playgama/bridge-defold/archive/refs/tags/v2.5.4.zip",
   "license": "MIT",
   "name": "Playgama Bridge",
   "platforms": [
@@ -15,6 +15,11 @@
   ],
   "project_url": "https://github.com/playgama/bridge-defold",
   "release_tags": [
+    {
+      "published_at": "2026-12-30T09:35:16Z",
+      "version": "v2.5.4",
+      "zip": "https://github.com/playgama/bridge-defold/archive/refs/tags/v2.5.4.zip"
+    },
     {
       "published_at": "2026-12-01T11:47:11Z",
       "version": "v2.5.0",
@@ -117,6 +122,12 @@
     }
   ],
   "releases": [
+    {
+      "message": "**Full Changelog**: https://github.com/Playgama/bridge-defold/compare/v2.5.0...v2.5.4",
+      "published_at": "2026-12-30T09:35:16Z",
+      "tag": "v2.5.4",
+      "zip": "https://github.com/playgama/bridge-defold/archive/refs/tags/v2.5.4.zip"
+    },
     {
       "message": "- **Leaderboards:** read entries by period with `getEntries(id, { period })` — `permanent` (default), `daily`, `weekly`, `monthly`. Platform leaderboards support only `permanent`.\n- **Multiplayer:** region selection with `getRegions()`, `region`, `setRegion()`; launch a room from the `multiplayer_room` URL parameter; failed joins report the real cause (new `MULTIPLAYER_INVALID_REQUEST` error); `joinRoom` retries with backoff.\n- **Storage:** throttled cloud writes with pending changes kept locally; after login the cloud wins, local data is used when the cloud is empty.\n- **Platforms:** initialization rejects if the platform SDK script fails to load instead of hanging.\n- **Playgama:** safe area support.\n- **Facebook:** SDK 8 best practices — loading progress, `onPause`, home screen shortcut, auto prompts; tournaments replace `globalLeaderboards`.\n- **Poki:** loading progress forwarded to `PokiSDK.gameLoadingProgress`; level progress and custom events sent via `PokiSDK.measure`; initialization continues when `PokiSDK.init()` is blocked by ad blockers.\n- **CrazyGames:** sandbox and custom parameters passed to Xsolla orders.",
       "published_at": "2026-12-01T11:47:11Z",
