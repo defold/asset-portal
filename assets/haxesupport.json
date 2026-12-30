@@ -21,6 +21,11 @@
   "project_url": "https://github.com/hxdefold/hxdefold",
   "release_tags": [
     {
+      "published_at": "2026-12-30T13:30:27Z",
+      "version": "v2.13.0",
+      "zip": "https://github.com/hxdefold/hxdefold/archive/refs/tags/v2.13.0.zip"
+    },
+    {
       "published_at": "2026-12-30T09:33:08Z",
       "version": "v2.12.0",
       "zip": "https://github.com/hxdefold/hxdefold/archive/refs/tags/v2.12.0.zip"
