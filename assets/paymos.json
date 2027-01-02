@@ -1,0 +1,28 @@
+{
+  "author_id": "paymos-labs",
+  "description": "Zero-dependency Lua 5.1 and LuaJIT library for integrating Paymos custodial crypto payments into Defold games and dedicated servers. Includes pure-Lua SHA-256 and HMAC-SHA256 request signing, constant-time X-Webhook-Signature verification, RFC 9457 ProblemDetails parsing with secret redaction, strict Hosted Checkout URL validation for sys.open_url, and an async http.request Merchant API v1 client covering 4 stablecoins (USDT, USDC, USD1, DAI) and gold-backed XAUT across 13 invoice deposit networks (11 Payment Channel and withdrawal networks) and 45 ISO 4217 fiat currencies.",
+  "id": "paymos",
+  "images": {
+    "hero": "paymos-hero.webp",
+    "thumb": "paymos-thumb.webp"
+  },
+  "isDefoldLibrary": true,
+  "library_url": "https://github.com/Paymos-labs/defold-paymos/archive/refs/tags/v1.0.0.zip",
+  "license": "MIT",
+  "name": "Paymos",
+  "platforms": [
+    "iOS",
+    "Android",
+    "macOS",
+    "Windows",
+    "Linux",
+    "HTML5"
+  ],
+  "project_url": "https://github.com/Paymos-labs/defold-paymos",
+  "tags": [
+    "Monetization",
+    "Network",
+    "Security"
+  ],
+  "website_url": "https://paymos.io/docs/server-sdks"
+}
